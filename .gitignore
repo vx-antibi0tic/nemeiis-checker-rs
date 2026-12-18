@@ -1,0 +1,8 @@
+/target/
+/target-msvc/
+build.log
+build-msvc.ps1
+*.csv
+*.json
+!tests/**
+nemtest*
